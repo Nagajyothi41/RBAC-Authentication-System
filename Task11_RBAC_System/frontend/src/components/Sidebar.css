@@ -1,0 +1,26 @@
+.sidebar{
+  width:240px;
+  height:100vh;
+  background:#0f172a;
+  position:fixed;
+  padding:25px;
+}
+
+.sidebar h2{
+  color:white;
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:12px;
+  margin-bottom:10px;
+  border-radius:8px;
+}
+
+.sidebar a:hover{
+  background:#1e293b;
+}

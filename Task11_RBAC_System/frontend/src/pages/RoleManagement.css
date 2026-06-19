@@ -1,0 +1,159 @@
+.role-container{
+  margin-left:250px;
+  padding:30px;
+  background:#f8fafc;
+  min-height:100vh;
+}
+
+.role-card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.role-card h2{
+  margin-bottom:20px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th{
+  background:#2563eb;
+  color:white;
+  padding:15px;
+}
+
+td{
+  padding:15px;
+  border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+  background:#f1f5f9;
+}
+@media (max-width: 768px){
+
+  .sidebar{
+    width:100%;
+    height:auto;
+    position:relative;
+  }
+
+  .main-content,
+  .profile-container,
+  .role-container{
+    margin-left:0;
+    padding:15px;
+  }
+
+  .stats-grid{
+    grid-template-columns:1fr;
+  }
+
+  table{
+    display:block;
+    overflow-x:auto;
+  }
+}
+.delete-btn{
+  background:red;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.delete-btn:hover{
+  opacity:0.8;
+}
+.delete-btn{
+  background:#ef4444;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.delete-btn:hover{
+  background:#dc2626;
+}
+.view-btn{
+  background:#10b981;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  margin-right:8px;
+  cursor:pointer;
+}
+
+.edit-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  margin-right:8px;
+  cursor:pointer;
+}
+
+.delete-btn{
+  background:#ef4444;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+.view-btn{
+  background:#10b981;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  margin-right:5px;
+  cursor:pointer;
+}
+
+.edit-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  margin-right:5px;
+  cursor:pointer;
+}
+
+.delete-btn{
+  background:#ef4444;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.update-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.edit-form{
+  margin-bottom:20px;
+}
+
+.edit-form input{
+  padding:10px;
+  margin-right:10px;
+}
